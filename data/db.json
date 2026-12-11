@@ -1,0 +1,214 @@
+{
+  "users": [
+    {
+      "id": "user_af135e290f6cbc",
+      "name": "Aria Chen",
+      "email": "aria@projectforge.local",
+      "passwordHash": "079cab073958ea584029476b2f7b71ff:c43d66b3c7a81c1f0d153fd202d66d7162428e0ecaaf96079b8ffb19fd9db264",
+      "createdAt": "2026-09-05T07:57:46.261Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile_ad6d56a79e67c7",
+      "userId": "user_af135e290f6cbc",
+      "name": "Aria Chen",
+      "email": "aria@projectforge.local",
+      "avatar": "",
+      "studentId": "CS-89241",
+      "program": "Final Year B.S. in Computer Science & Data Systems",
+      "university": "Stanford / Tech University",
+      "graduation": "June 2025",
+      "capstoneTrack": "Autonomous Systems",
+      "deadline": "14 Weeks (Midterm review in 6 weeks)",
+      "teamSize": "solo",
+      "domains": [
+        "Healthcare & Diagnostics",
+        "Edge AI & IoT",
+        "Privacy & Cryptography"
+      ],
+      "availableDomains": [
+        "Fintech",
+        "Web3 / Blockchain",
+        "Game Engines",
+        "Autonomous Robotics"
+      ],
+      "stackPreferences": [
+        "Python 3.11+",
+        "TypeScript / Node 20",
+        "Supabase (PostgreSQL + pgvector)",
+        "Vercel Edge",
+        "HuggingFace Inference"
+      ],
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Advanced"
+        },
+        {
+          "name": "PyTorch",
+          "level": "Intermediate"
+        },
+        {
+          "name": "React",
+          "level": "Intermediate"
+        },
+        {
+          "name": "TypeScript",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Docker",
+          "level": "Beginner"
+        },
+        {
+          "name": "SQL/PostgreSQL",
+          "level": "Intermediate"
+        }
+      ],
+      "updatedAt": "2026-09-05T07:58:01.670Z"
+    }
+  ],
+  "ideas": [
+    {
+      "id": "idea_246da2defff724",
+      "userId": "user_af135e290f6cbc",
+      "title": "MediScan AI",
+      "pitch": "Offline Vision Transformers for rural triage",
+      "status": "active",
+      "affinity": 98,
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ONNX"
+      ],
+      "createdAt": "2026-09-05T07:57:46.262Z"
+    },
+    {
+      "id": "idea_ff0bdd69d95e6d",
+      "userId": "user_af135e290f6cbc",
+      "title": "AuraSense",
+      "pitch": "Zero-video thermal/radar patient telemetry",
+      "status": "suggested",
+      "affinity": 94,
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ONNX"
+      ],
+      "createdAt": "2026-09-05T07:57:46.262Z"
+    },
+    {
+      "id": "idea_8e3bea23b9b36a",
+      "userId": "user_af135e290f6cbc",
+      "title": "BioSynth Log",
+      "pitch": "FDA compliance verification with vector citations",
+      "status": "saved",
+      "affinity": 89,
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ONNX"
+      ],
+      "createdAt": "2026-09-05T07:57:46.262Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project_1f663ff3cf420e",
+      "userId": "user_af135e290f6cbc",
+      "name": "MediScan AI",
+      "subtitle": "Edge-deployed Chest X-Ray Triage for Emergency Clinics",
+      "phase": "ML & Ingestion",
+      "progress": 45,
+      "auc": 0.912,
+      "active": true,
+      "updatedAt": "2026-09-05T07:57:46.261Z"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "mile_a9fb3f2c490ed2",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "title": "Dataset & Schema",
+      "status": "completed",
+      "order": 1
+    },
+    {
+      "id": "mile_b1ac90057bbdef",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "title": "Vision Transformer",
+      "status": "completed",
+      "order": 2
+    },
+    {
+      "id": "mile_732bef53af6b92",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "title": "API & ONNX",
+      "status": "active",
+      "order": 3
+    },
+    {
+      "id": "mile_5857bea217346e",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "title": "Clinical UI",
+      "status": "planned",
+      "order": 4
+    },
+    {
+      "id": "mile_c8551c91edbae8",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "title": "Defense Spec",
+      "status": "planned",
+      "order": 5
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "msg_a6726a70d57299",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "role": "mentor",
+      "text": "Your EfficientNet model reached 0.912 AUC, which comfortably exceeds the rubric threshold. What technical hurdle are you targeting next?",
+      "createdAt": "2026-09-05T07:45:46.262Z"
+    },
+    {
+      "id": "msg_9b7220ec2d9494",
+      "userId": "user_af135e290f6cbc",
+      "projectId": "project_1f663ff3cf420e",
+      "role": "user",
+      "text": "I am hitting high latency when generating Grad-CAM heatmaps on CPU.",
+      "createdAt": "2026-09-05T07:46:46.262Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log_91360e8e242fa3",
+      "userId": "user_af135e290f6cbc",
+      "type": "milestone",
+      "text": "Generated HIPAA-compliant synthetic DICOM test fixture.",
+      "createdAt": "2026-09-04T07:57:46.262Z"
+    },
+    {
+      "id": "log_22c31dd9c8d596",
+      "userId": "user_af135e290f6cbc",
+      "type": "profile",
+      "text": "Profile constraints updated.",
+      "createdAt": "2026-09-05T07:58:01.670Z"
+    }
+  ],
+  "memory": [
+    {
+      "id": "mem_5e5f354842cd1f",
+      "userId": "user_af135e290f6cbc",
+      "tokenSavings": 64,
+      "summary": "Profile, active project, skill stack, selected domains, and two mentor exchanges summarized.",
+      "lastSync": "2026-09-05T07:45:46.262Z"
+    }
+  ]
+}
